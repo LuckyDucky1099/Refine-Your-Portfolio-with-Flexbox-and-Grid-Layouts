@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Brenden Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body onload="hideSpinner()">
+
+  
+  <div id="spinner">
+    <div class="loader"></div>
+  </div>
+
+  
+  <header class="header">
+    <h1>Brenden's Portfolio</h1>
+  </header>
+
+  
+  <div class="container">
+
+    
+    <nav class="sidebar">
+      <a href="#summary">Summary</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+
+      <a class="resume-btn" href="Brenden_Resume.pdf" download>Download Resume</a>
+    </nav>
+
+    
+    <main class="main-container">
+
+      <section id="summary" class="section">
+        <h2>Summary</h2>
+        <p>I am a motivated student interested in cybersecurity, software development,
+                and building secure and efficient systems. I have loved computers my whole life 
+                and I always tried to take apart old things just to see how they work. One fun fact about me is that 
+                I run the social media for the Cybersecurity club The CyberJacks.</p>
+      </section>
+
+      <section id="education" class="section">
+        <h2>Education</h2>
+
+        <table class="edu-table">
+          <thead>
+            <tr>
+              <th>Institution / Company</th>
+                <th>Role / Degree</th>
+                <th>Duration</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Arizona State University</td>
+                    <td>Summer Research Internship</td>
+                    <td>05/2024 - 08/2024</td>
+            </tr>
+            <tr>
+              <td>Northern Arizona University</td>
+                    <td>Cybersecurity Student</td>
+                    <td>09/2025 - Present</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="skills" class="section grid-section">
+        <h2>Skills</h2>
+        <div class="grid skills-grid">
+          <div class="card">HTML</div>
+          <div class="card">CSS</div>
+          <div class="card">JavaScript</div>
+          <div class="card span">Cybersecurity</div>
+          <div class="card">Python</div>
+          <div class="card">GitHub</div>
+        </div>
+      </section>
+
+      <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="projects-grid">
+                <div class="project">
+                    <img src="codeproject1.png" alt="Project 1">
+                    <h3>Code Deobfuscation</h3>
+                    <p>Cybersecurity-related project from my summer internship.</p>
+                </div>
+
+                <div class="project">
+                    <img src="codeproject2.png" alt="Project 2">
+                    <h3>Portfolio Website</h3>
+                    <p>Personal website built using HTML and CSS.</p>
+                </div>
+
+                <div class="project">
+                    <img src="codeproject3.webp" alt="Project 3">
+                    <h3>Recent Experience</h3>
+                    <p>This past weekend (2/6-7) I got the oppertunity to attend the cybersecurity event called CactusCon. 
+                        It was located in Mesa, AZ and took place over two days filled with tech talks and workshops.</p>
+                </div>
+            </div>
+        </section>
+
+      <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>
+        Email:
+        <a href="mailto:bmc554@nau.edu">bmc554@nau.edu</a>
+    </p>
+        GitHub:
+        <a href="https://github.com/LuckyDucky1099" target="_blank">
+           github.com/LuckyDucky1099
+        </a>
+    </p>
+
+    <p>
+        LinkedIn:
+        <a href="https://www.linkedin.com/in/brenden-cabrera/" target="_blank">
+            linkedin.com/in/brenden-cabrera
+        </a>
+    </p>
+      </section>
+
+    </main>
+  </div>
+
+  
+  <footer class="footer">
+    <p>© 2026 Brenden</p>
+  </footer>
+
+  <script>
+    function hideSpinner() {
+      document.getElementById("spinner").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
